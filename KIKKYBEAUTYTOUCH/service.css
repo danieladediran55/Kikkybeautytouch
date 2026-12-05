@@ -1,0 +1,184 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #d9a6a0;
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #34252b;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+/* =========================
+   MAIN GALLERY HEADING
+========================= */
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    color: #34252b;
+    margin: 25px 0 35px;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   CAKE SECTION
+========================= */
+
+#cake {
+    width:100%;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(52, 37, 43, 0.15);
+}
+
+/* =========================
+   DETAILS CONTAINER
+========================= */
+
+#details {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+}
+
+
+/* =========================
+   SNACKS SECTION
+========================= */
+
+#snacks {
+    width: 49%;
+    background-color: #fff8f5;
+    border: 2px solid #34252b;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(52, 37, 43, 0.15);
+}
+
+/* =========================
+   MAKEUP SECTION
+========================= */
+
+#makeup {
+    width: 49%;
+    background-color: #fff8f5;
+    border: 2px solid #34252b;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(52, 37, 43, 0.15);
+}
+
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+#cake h3,
+#snacks h3,
+#makeup h3 {
+    text-align: center;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    font-weight: 700;
+    color: #34252b;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   PARAGRAPHS
+========================= */
+
+p {
+    text-align: center;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+    color: #49353d;
+    margin-bottom: 12px;
+}
+
+
+/* =========================
+   GALLERY IMAGES
+========================= */
+
+#cake img,
+#snacks img,
+#makeup img {
+    width: 46%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 2px solid #d9a6a0;
+    margin: 12px 1%;
+    display: inline;
+    transition: 0.4s ease;
+}
+
+/* IMAGE HOVER EFFECT */
+
+#cake img:hover,
+#snacks img:hover,
+#makeup img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 5px 15px rgba(52, 37, 43, 0.25);
+}
+
+/* =========================
+   OUR PROMISE
+========================= */
+
+#makeup h3:last-of-type {
+    margin-top: 25px;
+    color: #8b4b57;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #34252b;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 35px;
+    width: 100%;
+}
+
+footer h3 {
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+}
+
+footer p {
+    text-align: center;
+    color: #fff;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    padding-bottom: 10px;
+    margin-bottom: 0;
+}

@@ -1,0 +1,38 @@
+body{
+    background-color: #fff9f3;
+    height:1000px ;
+    width:100% ;
+}
+
+h2{
+    font-size: 35px;
+    font-family: Arial;
+    font-weight: 800;
+    text-align: center;
+}
+
+h3{
+    font-size: 25px;
+    font-family: Arial;
+    font-weight: 600;
+    text-align: center;  
+}
+
+p{
+    font-size:17px ;
+    font-family: Arial;
+    text-align: center;
+}
+
+footer{
+background-color: #34252b;
+border-radius:10px ;
+}
+
+footer h3{
+    padding: 10px;
+}
+
+footer p{
+    padding-bottom: 10px;
+}
