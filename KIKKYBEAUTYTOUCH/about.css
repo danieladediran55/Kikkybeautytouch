@@ -5,6 +5,38 @@ body{
 }
 
 
+
+/* =========================
+   HEADER / NAVIGATION
+========================= */
+
+#link {
+    width: 100%;
+    min-height: 75px;
+    background: #102A43;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 15px 25px;
+    flex-wrap: wrap;
+    border-radius: 10px;
+}
+
+#link a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+#link a:hover {
+    color: #D4A84F;
+    transform: translateY(-3px);
+}
+
+
 img {
     width: 200px;
     border-radius: 100%;
@@ -36,16 +68,7 @@ p{
     font-family: Arial;
 }
 
-#about{
-    display: flex;
-    justify-content:space-between;
-}
 
-.first{
-   height: 600px;
-    width: 48%;
-    border-radius: 20px;
-}
 
 .first h3{
     text-align: center;
@@ -55,11 +78,6 @@ p{
 }
 
 
-.second{
-    height: 600px;
-    width: 48%;
-    border-radius: 20px;
-}
 
 .second h3{
     text-align: center;
